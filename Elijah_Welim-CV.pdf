@@ -1,0 +1,641 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 8575
+>>
+stream
+0.200025 w
+0 G
+BT
+/F2 18 Tf
+20.6999999999999993 TL
+0.059 0.09 0.165 rg
+46. 793.8899999999999864 Td
+(ELIJAH WELIM) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.463 0.431 rg
+46. 777.8899999999999864 Td
+(Junior Data Analyst | Python · SQL · pandas · Data Visualisation | Root-Cause QA) Tj
+ET
+BT
+/F1 8.8 Tf
+10.1199999999999992 TL
+0.278 0.333 0.412 rg
+46. 763.8899999999999864 Td
+(Nairobi, Kenya  |  +254 798 376 065  |  agoiwelimelijah@gmail.com) Tj
+ET
+BT
+/F1 8.8 Tf
+10.1199999999999992 TL
+0.278 0.333 0.412 rg
+46. 751.8899999999999864 Td
+(GitHub: github.com/elijahwelim  |  LinkedIn: www.linkedin.com/in/elijah-agoi-welim) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.463 0.431 rg
+46. 733.8899999999999864 Td
+(PROFESSIONAL SUMMARY) Tj
+ET
+0.8 0.84 0.88 RG
+0.75 w
+46. 728.8899999999999864 m
+549.2799999999999727 728.8899999999999864 l
+S
+BT
+/F1 9.3 Tf
+10.6950000000000003 TL
+0.118 0.161 0.231 rg
+46. 714.8899999999999864 Td
+(Junior Data Analyst trained at Power Learn Project \(PLP\) Academy in Python, SQL, pandas, and data visualisation, with a) Tj
+ET
+BT
+/F1 9.3 Tf
+10.6950000000000003 TL
+0.118 0.161 0.231 rg
+46. 701.8899999999999864 Td
+(background in Mechanical & Mechatronics and remote diagnostics at TELUS International. Across my project work and) Tj
+ET
+BT
+/F1 9.3 Tf
+10.6950000000000003 TL
+0.118 0.161 0.231 rg
+46. 688.8899999999999864 Td
+(prior QA operations, I cleaned messy datasets, wrote multi-table SQL reports, and cut repeat equipment errors by 40% and) Tj
+ET
+BT
+/F1 9.3 Tf
+10.6950000000000003 TL
+0.118 0.161 0.231 rg
+46. 675.8899999999999864 Td
+(unplanned stoppages by ~60%. Fluent in English and native Kiswahili.) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.463 0.431 rg
+46. 650.8899999999999864 Td
+(DATA ANALYTICS PROJECTS) Tj
+ET
+0.8 0.84 0.88 RG
+0.75 w
+46. 645.8899999999999864 m
+549.2799999999999727 645.8899999999999864 l
+S
+BT
+/F2 9.6 Tf
+11.0399999999999991 TL
+0.059 0.09 0.165 rg
+46. 631.8899999999999864 Td
+(Mobile Money Onboarding & Retention Capstone \(PLP Academy\)) Tj
+ET
+BT
+/F1 8.6 Tf
+9.8899999999999988 TL
+0.059 0.463 0.431 rg
+46. 619.8899999999999864 Td
+(Tools: Python · pandas · SQL · Matplotlib) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 607.8899999999999864 Td
+(•  Cleaned and analysed 12,000+ mobile-money transaction and onboarding records in Python and SQL, finding that a) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 595.0899999999999181 Td
+(single KYC upload screen caused 38% of drop-offs and recommending a flow change linked to a +3.2 percentage-point) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 582.2899999999999636 Td
+(conversion lift.) Tj
+ET
+BT
+/F2 9.6 Tf
+11.0399999999999991 TL
+0.059 0.09 0.165 rg
+46. 564.4900000000000091 Td
+(SQL Relational KPI & SLA Reporting Suite \(Assignment A2\)) Tj
+ET
+BT
+/F1 8.6 Tf
+9.8899999999999988 TL
+0.059 0.463 0.431 rg
+46. 552.4900000000000091 Td
+(Tools: SQL · PostgreSQL · Window Functions) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 540.4900000000000091 Td
+(•  Wrote 12 multi-table SQL queries with CTEs, LEFT JOINs, and LAG/ROW_NUMBER window functions across) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 527.6899999999999409 Td
+(customer, transaction, and support tables, cutting weekly manual KPI prep time by ~65%.) Tj
+ET
+BT
+/F2 9.6 Tf
+11.0399999999999991 TL
+0.059 0.09 0.165 rg
+46. 509.8899999999999295 Td
+(Automated Data Cleaning & Quality Audit Pipeline \(Assignment A1\)) Tj
+ET
+BT
+/F1 8.6 Tf
+9.8899999999999988 TL
+0.059 0.463 0.431 rg
+46. 497.8899999999999295 Td
+(Tools: Python · pandas · NumPy) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 485.8899999999999295 Td
+(•  Built a pandas cleaning script with 7 schema and duplicate checks for 5,400+ operational records, reducing missing and) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 473.0899999999999181 Td
+(malformed fields from 14.2% to under 0.5%.) Tj
+ET
+BT
+/F2 9.6 Tf
+11.0399999999999991 TL
+0.059 0.09 0.165 rg
+46. 455.2899999999999068 Td
+(Onboarding Flow A/B Experiment Evaluation \(Assignment A5\)) Tj
+ET
+BT
+/F1 8.6 Tf
+9.8899999999999988 TL
+0.059 0.463 0.431 rg
+46. 443.2899999999999068 Td
+(Tools: Python · SciPy · Statsmodels · Seaborn) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 431.2899999999999068 Td
+(•  Tested a 4,200-user onboarding A/B experiment using two-proportion z-tests and cohort splits, confirming a +4.1%) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 418.4899999999998954 Td
+(completion lift \(p < 0.01\) in a 1-page summary for reviewers.) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.463 0.431 rg
+46. 392.689999999999884 Td
+(TECHNICAL & ANALYTICAL SKILLS) Tj
+ET
+0.8 0.84 0.88 RG
+0.75 w
+46. 387.689999999999884 m
+549.2799999999999727 387.689999999999884 l
+S
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+46. 373.689999999999884 Td
+(Analytics & Visualisation: Python \(pandas, NumPy, Matplotlib, Seaborn\) · SQL \(CTEs, JOINs, Window Functions\) · Data) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+46. 360.8899999999998727 Td
+(Cleaning & EDA · Hypothesis Testing · KPI Reporting · Data Visualisation) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+46. 345.0899999999998613 Td
+(Quality Assurance & Systems: Root-Cause Analysis \(40% Repeat-Error Reduction\) · SOP Compliance & QA Audits ·) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+46. 332.2899999999998499 Td
+(Prompt Evaluation & AI Workflows · Diagnostic Logging) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+46. 316.4899999999998954 Td
+(Languages: English \(Professional — Technical Docs & Reporting\) · Kiswahili \(Native — Standard & Kenyan Swahili\)) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.463 0.431 rg
+46. 291.6899999999999409 Td
+(PROFESSIONAL EXPERIENCE) Tj
+ET
+0.8 0.84 0.88 RG
+0.75 w
+46. 286.6899999999999409 m
+549.2799999999999727 286.6899999999999409 l
+S
+BT
+/F2 9.8 Tf
+11.2699999999999996 TL
+0.059 0.09 0.165 rg
+46. 272.6899999999999409 Td
+(Maintenance Support Technician — Diagnostics, QA & Documentation) Tj
+ET
+BT
+/F1 8.8 Tf
+10.1199999999999992 TL
+0.278 0.333 0.412 rg
+46. 260.6899999999999409 Td
+(TELUS International  ·  Remote  ·  Recent Role) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 247.6899999999999409 Td
+(•  Tracked recurring fault patterns across maintenance logs and manufacturer specs, cutting repeat errors by 40% and) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 234.8899999999999864 Td
+(unplanned stoppages by ~60%.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 220.0900000000000318 Td
+(•  Resolved 8–12 operational issues per week within SLA targets, reducing average resolution downtime by ~20%.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 205.2900000000000773 Td
+(•  Kept daily diagnostic records and usage logs in digital management systems so shift handoffs stayed accurate and) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 192.4900000000001228 Td
+(traceable.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.118 0.161 0.231 rg
+52. 177.6900000000001683 Td
+(•  Followed written SOPs and technical schematics across all repairs, maintaining zero lost-time safety incidents.) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.463 0.431 rg
+46. 150.8900000000002137 Td
+(EDUCATION & CERTIFICATIONS) Tj
+ET
+0.8 0.84 0.88 RG
+0.75 w
+46. 145.8900000000002137 m
+549.2799999999999727 145.8900000000002137 l
+S
+BT
+/F1 9.1 Tf
+10.4649999999999981 TL
+0.118 0.161 0.231 rg
+52. 131.8900000000002137 Td
+(•  Data Analytics Career Track — Power Learn Project \(PLP\) Academy \(Python, SQL, pandas, EDA, Visualisation &) Tj
+ET
+BT
+/F1 9.1 Tf
+10.4649999999999981 TL
+0.118 0.161 0.231 rg
+52. 119.0900000000002592 Td
+(Capstone\)) Tj
+ET
+BT
+/F1 9.1 Tf
+10.4649999999999981 TL
+0.118 0.161 0.231 rg
+52. 104.2900000000003047 Td
+(•  AI Safari Certificate \(4 Weeks\) — Power Learn Project / Next Chymia / EMURGO Africa \(Agentic Frameworks, AI) Tj
+ET
+BT
+/F1 9.1 Tf
+10.4649999999999981 TL
+0.118 0.161 0.231 rg
+52. 91.4900000000003502 Td
+(Automation, Prompt Engineering, AI Ethics & Governance\)) Tj
+ET
+BT
+/F1 9.1 Tf
+10.4649999999999981 TL
+0.118 0.161 0.231 rg
+52. 76.6900000000003956 Td
+(•  Certificate in Artificial Intelligence \(AI\) — Power Learn Project \(PLP\) Academy \(Foundational AI Systems & Applied) Tj
+ET
+BT
+/F1 9.1 Tf
+10.4649999999999981 TL
+0.118 0.161 0.231 rg
+52. 63.8900000000004411 Td
+(Workflows\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 585
+>>
+stream
+0.75 w
+0.8 0.84 0.88 RG
+BT
+/F1 9.1 Tf
+10.4649999999999981 TL
+0.118 0.161 0.231 rg
+52. 795.8899999999999864 Td
+(•  Diploma in Technology — Mechanical and Mechatronics \(Industrial & Plant Engineering\) — Technical University of Kenya) Tj
+ET
+BT
+/F1 9.1 Tf
+10.4649999999999981 TL
+0.118 0.161 0.231 rg
+52. 783.0900000000000318 Td
+(\(Credit — Upper Division\)) Tj
+ET
+BT
+/F1 9.1 Tf
+10.4649999999999981 TL
+0.118 0.161 0.231 rg
+52. 768.2899999999999636 Td
+(•  Certificate in Computer Studies \(Digital Literacy, Documentation & Data Systems\) · Certificate in Technology \(ICS College\)) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261208231725+03'00')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000009552 00000 n 
+0000011377 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000008779 00000 n 
+0000008916 00000 n 
+0000009615 00000 n 
+0000009740 00000 n 
+0000009870 00000 n 
+0000010003 00000 n 
+0000010141 00000 n 
+0000010265 00000 n 
+0000010394 00000 n 
+0000010526 00000 n 
+0000010662 00000 n 
+0000010790 00000 n 
+0000010917 00000 n 
+0000011046 00000 n 
+0000011179 00000 n 
+0000011281 00000 n 
+0000011627 00000 n 
+0000011713 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <DC54A77330B8DC642AAA83D876407A48> <DC54A77330B8DC642AAA83D876407A48> ]
+>>
+startxref
+11817
+%%EOF

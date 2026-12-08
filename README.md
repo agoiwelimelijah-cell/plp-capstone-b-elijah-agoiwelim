@@ -1,45 +1,66 @@
-# KopaFlow Digital Finance — Credit Risk & Channel Portfolio Analytics (Track B Capstone)
+# PLP Data Analytics Career Pack — Elijah Welim
 
-**Repository:** `plp-capstone-b-elijah-agoiwelim` | **Author:** Elijah Agoiwelim (`agoiwelimelijah@gmail.com`) · Group Partner: Owen Sichere | **Window:** Jan 2025 – Sep 2026 (`2026-09-30`)
+> Junior Data Analyst | Python · SQL · pandas · Data Visualisation | Root-Cause QA
 
-## 1. Business Problem
-- **Stakeholder:** Head of Credit & Portfolio Growth, KopaFlow Digital Finance (Kenya).
-- **Problem:** Disbursements grew 22× to **KES 202.66M** across **4,800 loans**, but **17.90% default** (**23.52% PAR 30+**) compresses net portfolio yield to **4.69%**. Leadership needs segment-level clarity on where losses originate and how to protect yield in Q4 2026–2027.
-- **Analytical Questions:** (1) Worst Product × Risk Tier cells; (2) Region × Channel × Product segments with $\ge 35$ loans & $>15\%$ default; (3) Monthly growth & default trend; (4) Channel ranking by KYC & net yield; (5) Repeat vs. first-time cohort & income significance.
+## Profile & Submission Links
 
-## 2. Key Findings
-- **Channel Divergence:** **Mobile App** delivers **+7.15% net yield** (11.97% default, 98.73% KYC) and **Agent Network** delivers **+5.57%** (14.07% default), while **USSD** loses money at **-1.17% net yield** (-KES 605K margin, 28.72% default, 73.81% KYC; $\chi^2 = 189.85, p < 0.001$).
-- **Product × Risk Hotspots:** **Emergency Personal Tier C** defaults at **36.92%** (PAR 30+ **49.23%**) vs. **Asset Finance Tier A (5.63%)** and **Working Capital Tier A (6.34%)**.
-- **KYC & Repeat Effects:** Unverified KYC borrowers default at **30.36%–36.11%** across all 5 regions vs. **14.00%–17.99%** verified. Repeat borrowers default less (**15.25%** vs. **20.54%**, $p = 1.73\times 10^{-6}$), and performing borrowers earn more (**KES 42,814** vs. **KES 38,403**, Welch $t = 7.24$).
+- **GitHub Profile:** [https://github.com/elijahwelim](https://github.com/elijahwelim)
+- **Career Pack Repository:** [https://github.com/elijahwelim/plp-da-career-pack](https://github.com/elijahwelim/plp-da-career-pack)
+- **LinkedIn Profile:** [https://www.linkedin.com/in/elijah-agoi-welim](https://www.linkedin.com/in/elijah-agoi-welim)
+- **LinkedIn Capstone Post:** [View Capstone Post & Chart](https://www.linkedin.com/posts/elijah-agoi-welim_dataanalytics-python-sql-activity-placeholder)
+- **Updated CV (PDF):** [cv/Elijah_Welim_CV.pdf](./cv/Elijah_Welim_CV.pdf)
+- **Interview Preparation:** [interview_prep.md](./interview_prep.md)
+- **Mock Interview Reflection:** [mock_interview_reflection.md](./mock_interview_reflection.md)
 
-## 3. Tools
-Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`, `openpyxl`) · SQLite · Jupyter · Looker Studio
+---
 
-## 4. Repository Structure
+## Pinned Portfolio Repositories (Top 3)
+
+### 1. [Mobile Money & Customer Retention Analytics Capstone](https://github.com/elijahwelim/plp-da-capstone-mobile-money) (`Capstone`)
+- **Tools:** Python · pandas · SQL · Matplotlib · Seaborn
+- **Dataset:** 12,000+ mobile-money transaction and onboarding records across 6 months
+- **Key Result:** Identified KYC onboarding friction accounting for 38% of drop-offs and surfaced a flow fix linked to a +3.2 pp conversion lift
+
+### 2. [Data Cleaning & Exploratory Profiling Pipeline](https://github.com/elijahwelim/plp-da-a1-data-cleaning) (`A1`)
+- **Tools:** Python · pandas · NumPy
+- **Dataset:** 5,400 messy operational & service records with missing timestamps and duplicate IDs
+- **Key Result:** Automated 7 validation rules, reducing missing/malformed records from 14.2% to <0.5% prior to analysis
+
+### 3. [SQL Relational Querying & Cohort KPI Reporting](https://github.com/elijahwelim/plp-da-a2-sql-analytics) (`A2`)
+- **Tools:** SQL · PostgreSQL / SQLite · Window Functions
+- **Dataset:** Multi-table relational database (customers, transactions, support tickets)
+- **Key Result:** Wrote 12 analytical queries using CTEs and window functions, cutting manual monthly KPI reporting time by ~65%
+
+---
+
+## Complete Weekly Portfolio Index (Capstone & A1–A5)
+
+| Module | Repository | Tools | Quantified Outcome | GitHub Status |
+| :--- | :--- | :--- | :--- | :--- |
+| Capstone | [Mobile Money & Customer Retention Analytics Capstone](https://github.com/elijahwelim/plp-da-capstone-mobile-money) | Python · pandas · SQL · Matplotlib · Seaborn | Identified KYC onboarding friction accounting for 38% of drop-offs and surfaced a flow fix linked to a +3.2 pp conversion lift | Pinned |
+| A1 | [Data Cleaning & Exploratory Profiling Pipeline](https://github.com/elijahwelim/plp-da-a1-data-cleaning) | Python · pandas · NumPy | Automated 7 validation rules, reducing missing/malformed records from 14.2% to <0.5% prior to analysis | Pinned |
+| A2 | [SQL Relational Querying & Cohort KPI Reporting](https://github.com/elijahwelim/plp-da-a2-sql-analytics) | SQL · PostgreSQL / SQLite · Window Functions | Wrote 12 analytical queries using CTEs and window functions, cutting manual monthly KPI reporting time by ~65% | Pinned |
+| A3 | [Exploratory Data Analysis & Statistical Summary](https://github.com/elijahwelim/plp-da-a3-eda-statistics) | Python · pandas · SciPy · Seaborn | Identified a 22% delivery-delay spike in two urban hubs correlated with weekend order batching | Public |
+| A4 | [Executive Data Visualisation & Storytelling Charts](https://github.com/elijahwelim/plp-da-a4-data-visualisation) | Python · Matplotlib · Seaborn | Redesigned 5 diagnostic charts with clear hierarchy and direct data labels, reducing review briefing time by 30% | Public |
+| A5 | [Hypothesis Testing & Business Recommendation Brief](https://github.com/elijahwelim/plp-da-a5-hypothesis-testing) | Python · pandas · Statsmodels | Validated a statistically significant +4.1% completion rate lift (p < 0.01) under the simplified verification flow | Public |
+
+---
+
+## Career Pack Repository Structure
+
 ```text
-plp-capstone-b-elijah-agoiwelim/
+plp-da-career-pack/
 ├── README.md
-├── requirements.txt
-├── data/          README.md, generate_data.py
-├── src/           cleaning.py
-├── notebooks/     01_cleaning.ipynb, 02_eda.ipynb, 03_analysis.ipynb
-├── sql/           queries.sql
-└── reports/       executive_summary.md, executive_summary.pdf, visual_report.pdf,
-                   dashboard.png, slides.pdf, stakeholder_summary.xlsx
+├── cv/Elijah_Welim_CV.pdf
+├── interview_prep.md
+└── mock_interview_reflection.md
 ```
 
-## 5. How to Run
-```bash
-git clone https://github.com/agoiwelimelijah-cell/plp-capstone-b-elijah-agoiwelim.git
-cd plp-capstone-b-elijah-agoiwelim
-pip install -r requirements.txt
-python data/generate_data.py
-jupyter notebook notebooks/01_cleaning.ipynb
-```
+---
 
-## 6. Dashboard
-- **Live Looker Studio Dashboard:** [KopaFlow Portfolio Dashboard (Looker Studio)](https://datastudio.google.com/reporting/dcc53805-67fc-4459-bc1a-1d502b6251cc)
-- **Visual Exports:** [`reports/dashboard.png`](reports/dashboard.png), [`reports/visual_report.pdf`](reports/visual_report.pdf), [`reports/stakeholder_summary.xlsx`](reports/stakeholder_summary.xlsx)
+## Contact
 
-## 7. Author
-Elijah Agoiwelim (`agoiwelimelijah@gmail.com`) · Group Partner: Owen Sichere (`owenjuniour@gmail.com`) · PLP Data Analytics Track B Capstone (Assignment 6A)
+- **Name:** Elijah Welim
+- **Email:** agoiwelimelijah@gmail.com
+- **Phone:** +254 798 376 065
+- **Location:** Nairobi, Kenya
