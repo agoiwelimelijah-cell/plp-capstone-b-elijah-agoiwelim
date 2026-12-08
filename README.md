@@ -1,7 +1,7 @@
 # KopaFlow Digital Finance — Credit Risk & Channel Portfolio Analytics (Track B Capstone)
 
-**Repository:** `plp-capstone-b-owen-sichere`  
-**Author:** Owen Sichere (`owenjuniour@gmail.com`)  
+**Repository:** `plp-capstone-b-elijah-agoiwelim`  
+**Author:** Elijah Agoiwelim (`agoiwelimelijah@gmail.com`)  
 **Track:** Track B (FinTech & Digital Financial Services Analytics)  
 **Reporting Window:** January 2025 – September 2026 (`as_of_date = 2026-09-30`)
 
@@ -52,7 +52,7 @@
 ## 4. Repository Structure
 
 ```text
-plp-capstone-b-owen-sichere/
+`plp-capstone-b-elijah-agoiwelim` 
 ├── README.md                          # Project brief, key findings, setup & dashboard link
 ├── requirements.txt                   # Exact Python dependencies
 ├── data/
@@ -82,8 +82,9 @@ plp-capstone-b-owen-sichere/
 
 ```bash
 # 1. Clone the repository and enter the directory
-git clone https://github.com/owenjuniour-max/plp-capstone-b-owen-sichere.git
-cd plp-capstone-b-owen-sichere
+git clone https://github.com/agoiwelimelijah-cell/plp-capstone-b-elijah-agoiwelim.git
+cd plp-capstone-b-elijah-agoiwelim
+
 
 # 2. Install Python dependencies
 pip install -r requirements.txt
@@ -109,6 +110,6 @@ jupyter notebook notebooks/03_analysis.ipynb
 
 ## 7. Author Details
 
-- **Name:** Owen Sichere
-- **Email:** `owenjuniour@gmail.com`
-- **Program:** PLP Data Analytics — Track B End-to-End Capstone (Assignment 6B)
+- **Name:** Elijah Agoiwelim
+- **Email:** `agoiwelimelijah@gmail.com`
+- **Program:** PLP Data Analytics — Track B End-to-End Capstone (Assignment 6A)
